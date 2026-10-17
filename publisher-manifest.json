@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "b02d0859614b743a6b140427",
+  "owner": "cwkfnyqmm",
+  "repo": "page-1c5c516ab3ca42042bee298a",
+  "title": "牧场物语",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1c5c516ab3ca42042bee298a",
+      "a": "牧场物语",
+      "b": "",
+      "entity": "牧场物语",
+      "brand": "牧场物语",
+      "separator": "",
+      "path": "index.html",
+      "hash": "e351f3eba195ce2a6e0338e19123743e7abdff35d0fdc7b5746c1d75f948ab1d",
+      "content": {
+        "keyword1": "牧场物语",
+        "keyword2": "",
+        "primary_entity": "牧场物语",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "牧场物语提供简洁高效的数字生活连接管理服务。通过多栏网格与清晰的方案，助您轻松驾驭复杂的网络环境。",
+          "AI_DESCRIPTION": "牧场物语提供简洁高效的数字生活连接管理服务。通过多栏网格与清晰的方案，助您轻松驾驭复杂的网络环境。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n:root {--bg-color: #262220;--card-bg: #322D2A;--mint: #7FFFD4;--mint-dim: #4CAFA0;--text-main: #F4F1EA;--text-muted: #B8B3AC;--border-color: #453F3B;--shadow: 0 16px 32px rgba(0, 0, 0, 0.35)}\n* {box-sizing: border-box;margin: 0;padding: 0}\nbody {background-color: var(--bg-color);color: var(--text-main);font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif;line-height: 1.6;padding: 0 1.5rem}\nheader {max-width: 1200px;margin: 0 auto;padding: 2rem 0;display: flex;justify-content: space-between;align-items: center;border-bottom: 1px solid var(--border-color)}\n.brand-logo {font-size: 1.25rem;font-weight: 700;letter-spacing: 0.1em;color: var(--mint);text-decoration: none}\nnav.inline-nav {display: flex;gap: 1.5rem}\nnav.inline-nav a {color: var(--text-muted);text-decoration: none;font-size: 0.95rem;transition: color 0.2s}\nnav.inline-nav a:hover {color: var(--mint)}\nmain {max-width: 1200px;margin: 0 auto}\n.hero-section {padding: 5rem 0 3rem 0}\n.magazine-grid {display: grid;grid-template-columns: 2fr 1fr;gap: 3rem;align-items: start}\n@media (max-width: 768px) {\n  .magazine-grid {grid-template-columns: 1fr;gap: 2rem}\n}\n.hero-main h1 {font-size: 3.5rem;font-weight: 800;line-height: 1.1;margin-bottom: 1.5rem;color: var(--text-main)}\n.hero-main h1 span {color: var(--mint)}\n.hero-quote {font-size: 1.2rem;color: var(--mint-dim);border-left: 3px solid var(--mint);padding-left: 1rem;margin-top: 2rem;font-style: italic}\n.hero-side {background-color: var(--card-bg);padding: 2rem;border-radius: 20px;box-shadow: var(--shadow)}\n.hero-side h3 {font-size: 1.1rem;margin-bottom: 1rem;color: var(--mint)}\n.hero-side p {color: var(--text-muted);font-size: 0.95rem;margin-bottom: 1.5rem}\n.btn {display: inline-block;background-color: var(--mint);color: var(--bg-color);padding: 0.75rem 1.5rem;border-radius: 10px;text-decoration: none;font-weight: 600;font-size: 0.95rem;transition: opacity 0.2s}\n.btn:hover {opacity: 0.9}\nsection {padding: 4rem 0;border-top: 1px solid var(--border-color)}\nsection h2 {font-size: 2rem;margin-bottom: 2rem;font-weight: 700}\n.plans-stack {display: flex;flex-direction: column;gap: 2rem}\n.plan-card {background-color: var(--card-bg);border-radius: 20px;padding: 2.5rem;box-shadow: var(--shadow);display: flex;justify-content: space-between;align-items: flex-start;flex-wrap: wrap;gap: 2rem;border: 1px solid var(--border-color)}\n.plan-card.featured {border-color: var(--mint)}\n.plan-info {flex: 1;min-width: 280px}\n.plan-name {font-size: 1.5rem;font-weight: 700;margin-bottom: 0.5rem}\n.plan-price {font-size: 2rem;font-weight: 800;color: var(--mint);margin-bottom: 0.5rem}\n.plan-annual {font-size: 0.9rem;color: var(--text-muted);margin-bottom: 1.5rem}\n.plan-features {list-style: none}\n.plan-features li {margin-bottom: 0.55rem;color: var(--text-muted);font-size: 0.95rem;position: relative;padding-left: 1.25rem}\n.plan-features li::before {content: \"—\";position: absolute;left: 0;color: var(--mint)}\n.plan-action {display: flex;flex-direction: column;justify-content: center;align-items: flex-end;min-width: 160px}\n@media (max-width: 768px) {\n  .plan-action {align-items: flex-start}\n}\n.guide-grid {display: grid;grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));gap: 2rem}\n.guide-card {background-color: var(--card-bg);padding: 2rem;border-radius: 20px;box-shadow: var(--shadow)}\n.guide-card h3 {font-size: 1.25rem;margin-bottom: 1rem;color: var(--mint)}\n.guide-card p {color: var(--text-muted);font-size: 0.95rem}\n.faq-list {display: flex;flex-direction: column;gap: 1rem;max-width: 800px}\ndetails.faq-item {background-color: var(--card-bg);border-radius: 16px;box-shadow: var(--shadow);overflow: hidden;border: 1px solid var(--border-color)}\nsummary.faq-question {padding: 1.5rem;font-size: 1.1rem;font-weight: 600;cursor: pointer;outline: none;color: var(--text-main);list-style: none;display: flex;justify-content: space-between;align-items: center}\nsummary.faq-question::-webkit-details-marker {display: none}\nsummary.faq-question::after {content: \"+\";font-size: 1.5rem;color: var(--mint);font-weight: 400}\ndetails.faq-item[open] summary.faq-question::after {content: \"−\"}\n.faq-answer {padding: 0 1.5rem 1.5rem 1.5rem;color: var(--text-muted);font-size: 0.95rem;border-top: 1px solid var(--border-color);padding-top: 1rem}\nfooter {max-width: 1200px;margin: 0 auto;padding: 3rem 0;border-top: 1px solid var(--border-color);text-align: center;color: var(--text-muted);font-size: 0.85rem}\n</style><header>\n  <a href=\"#\" class=\"brand-logo\">牧场物语</a>\n  <nav class=\"inline-nav\">\n    <a href=\"#plans\">方案</a>\n    <a href=\"#guide\">使用说明</a>\n    <a href=\"#faq\">常见问题</a>\n  </nav>\n</header>\n\n<main>\n  <div class=\"hero-section\">\n    <div class=\"magazine-grid\">\n      <div class=\"hero-main\">\n        <h1>牧场物语 · 数字生活的<span>静谧与高效</span></h1>\n        <p>在纷繁复杂的网络空间中，牧场物语为您提供清爽、克制且井然有序的连接管理服务。告别冗余，回归本质。</p>\n        <div class=\"hero-quote\">\n          “如旷野般开阔，如农庄般笃定。让每一次连接都自然发生。”\n        </div>\n      </div>\n      <div class=\"hero-side\">\n        <h3>快速导航</h3>\n        <p>直接选择适合您的方案或了解核心说明，开启高效连接之旅。</p>\n        <a href=\"#plans\" class=\"btn\">查看订阅方案</a>\n      </div>\n    </div>\n  </div>\n\n  <section id=\"plans\">\n    <h2>订阅方案</h2>\n    <div class=\"plans-stack\">\n      <div class=\"plan-card\">\n        <div class=\"plan-info\">\n          <div class=\"plan-name\">基础版</div>\n          <div class=\"plan-price\">¥15/月</div>\n          <div class=\"plan-annual\">按年付仅需 ¥150/年</div>\n          <ul class=\"plan-features\">\n            <li>每月 100GB 极速流量</li>\n            <li>支持 3 台设备同时在线</li>\n            <li>解锁基础流媒体</li>\n            <li>普通线路节点池</li>\n          </ul>\n        </div>\n        <div class=\"plan-action\">\n          <a href=\"#\" class=\"btn\">选择基础版</a>\n        </div>\n      </div>\n\n      <div class=\"plan-card featured\">\n        <div class=\"plan-info\">\n          <div class=\"plan-name\">旗舰版</div>\n          <div class=\"plan-price\">¥35/月</div>\n          <div class=\"plan-annual\">按年付仅需 ¥350/年</div>\n          <ul class=\"plan-features\">\n            <li>每月 300GB 极速流量</li>\n            <li>支持 5 台设备同时在线</li>\n            <li>全节点原生流媒体解锁</li>\n            <li>IPLC 专线游戏加速优化</li>\n            <li>7x24 优先工单支持</li>\n          </ul>\n        </div>\n        <div class=\"plan-action\">\n          <a href=\"#\" class=\"btn\">选择旗舰版</a>\n        </div>\n      </div>\n\n      <div class=\"plan-card\">\n        <div class=\"plan-info\">\n          <div class=\"plan-name\">团队版</div>\n          <div class=\"plan-price\">¥85/月</div>\n          <div class=\"plan-annual\">按年付仅需 ¥850/年</div>\n          <ul class=\"plan-features\">\n            <li>每月 1000GB 极速流量</li>\n            <li>支持 20 台设备同时在线</li>\n            <li>VIP 专属高带宽节点</li>\n            <li>支持企业定制路由</li>\n            <li>专属客户经理服务</li>\n          </ul>\n        </div>\n        <div class=\"plan-action\">\n          <a href=\"#\" class=\"btn\">选择团队版</a>\n        </div>\n      </div>\n    </div>\n  </section>\n\n  <section id=\"guide\">\n    <h2>使用说明</h2>\n    <div class=\"guide-grid\">\n      <div class=\"guide-card\">\n        <h3>1. 获取订阅</h3>\n        <p>挑选符合您日常需求的方案并完成配置。系统将在后台自动为您开通账户权限。</p>\n      </div>\n      <div class=\"guide-card\">\n        <h3>2. 导入客户端</h3>\n        <p>复制专属订阅链接，导入您习惯使用的各类主流客户端中，一键同步节点信息。</p>\n      </div>\n      <div class=\"guide-card\">\n        <h3>3. 建立连接</h3>\n        <p>挑选合适的线路节点，轻触连接。牧场物语将持续保障您在数字世界中的顺畅与安全。</p>\n      </div>\n    </div>\n  </section>\n\n  <section id=\"faq\">\n    <h2>常见问题</h2>\n    <div class=\"faq-list\">\n      <details class=\"faq-item\">\n        <summary class=\"faq-question\">如何开始使用牧场物语的服务？</summary>\n        <div class=\"faq-answer\">\n          您只需在上方选择心仪的订阅方案并完成购买，随后在用户中心获取订阅链接，将其导入支持的客户端即可开始使用。\n        </div>\n      </details>\n\n      <details class=\"faq-item\">\n        <summary class=\"faq-question\">流量用尽后该如何处理？</summary>\n        <div class=\"faq-answer\">\n          当月流量额度耗尽后，您可以选择提前重置流量包，或者等待下个月初自动重置。团队版用户可联系专属客户经理进行临时额度调配。\n        </div>\n      </details>\n\n      <details class=\"faq-item\">\n        <summary class=\"faq-question\">支持哪些设备与系统平台？</summary>\n        <div class=\"faq-answer\">\n          牧场物语适配主流的操作系统与客户端软件，涵盖桌面端与移动端。具体客户端配置教程可在登录后的用户后台查阅。\n        </div>\n      </details>\n\n      <details class=\"faq-item\">\n        <summary class=\"faq-question\">遇到连接不稳定时该怎么办？</summary>\n        <div class=\"faq-answer\">\n          建议首先检查客户端的订阅是否为最新状态。如仍未改善，可尝试切换至其他节点，或通过工单系统联系技术支持。\n        </div>\n      </details>\n    </div>\n  </section>\n</main>\n\n<footer>\n  <p>© 牧场物语 保留所有权利。</p>\n</footer>",
+          "hash": "ebae4ceb1e95dc70eae4ff08eba39d05f573e70140260cd5a46eb695380de34b",
+          "seo": {
+            "title": "牧场物语 - 数字生活与连接管理",
+            "keywords": "牧场物语,连接管理,数字生活,流量服务,网络优化",
+            "description": "牧场物语提供简洁高效的数字生活连接管理服务。通过多栏网格与清晰的方案，助您轻松驾驭复杂的网络环境。"
+          },
+          "provider": "grok",
+          "model": "gemini-3.7-flash",
+          "design": {
+            "no": "2498",
+            "hero": "3 杂志式多栏网格配引言",
+            "palette": "9 深棕配薄荷",
+            "nav": "3 首屏内嵌锚点标签",
+            "card": "3 大圆角软阴影",
+            "plans_view": "4 单列大卡依次堆叠",
+            "faq_view": "4 details 折叠",
+            "tone": "3 简洁利落的短句",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "upqok.cn",
+    "host": "p-00cd393bf1.upqok.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "e53cf1f7e3382afd089c17849414b3f6106a724965c88348f5de53932c2fd205",
+    "sitemap.xml": "8c472b99678c5f7d6ed71888cc89186c2858b41c3ea71821a97fbcb8f429214e",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "3c8547cecc824cdb3981629c09d5d05bade6de58ae5bb363af0def4d92407557",
+    "robots.txt": "d9a95b1ad35a3899428b64677b3620164addac92af10ac0cdbb72568cf180c57",
+    "28e872d2a3b1fe669caca5672d3bb37a.txt": "e86d45ff830da1cd94fd122947a0c5c12b66f3b945b3aa8436a766efbe6bd9a9"
+  },
+  "revision": "9b87ca6f5a8d8afd78e9358e60bedf312ea897deb6d9d2f159872cd8c0b3126a"
+}
